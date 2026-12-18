@@ -2,6 +2,9 @@
 
 # Release portal-igs
 
+## Release 1.4.9
+- Updated minor/patch versions of dependencies
+
 ## Release 1.4.8
 - Updated minor/patch versions of dependencies
 - Removed legacy code
